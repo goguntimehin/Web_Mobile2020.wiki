@@ -1,6 +1,6 @@
 ## This is my Screenshots i have tried several times, i still do not why the image is still big after i upload on my image URL.
 
-### This is a log in page and after clicing on that it shows the next page. Login page was created with a user id Josh and password from Mainactivity,java and building is from the layout.
+### This is a log in page and after clicking on that it shows the next page. Login page was created with a user id Josh and password from Mainactivity,java and building is from the layout.
 
 
 

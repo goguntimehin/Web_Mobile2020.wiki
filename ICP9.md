@@ -16,7 +16,7 @@
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp9/Documentation/Mobile%202%20screenshot.PNG?raw=true)
 
 
-### Clicking on the Order button will open up my order in my gmail compose showing the the order i placed with the quantity and the total price.  
+### Clicking on the Order button will open up my order in my gmail compose showing the the order i placed with the quantity and the total price and send it to my School Email  
 
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp9/Documentation/Mobile%205%20Screenshot.PNG?raw=true)
 

@@ -10,7 +10,7 @@
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp9/Documentation/mobile%201%20screenshot.PNG?raw=true)
 
 
-
+   
 ### So when you click on the summary button, you can see the summary detail of your order with the quantity
 
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp9/Documentation/Mobile%202%20screenshot.PNG?raw=true)
@@ -19,6 +19,18 @@
 ### Clicking on the Order button will open up my order in my gmail compose showing the the order i placed with the quantity and the total price and send it to my School Email  
 
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp9/Documentation/Mobile%205%20Screenshot.PNG?raw=true)
+
+
+### Finally, You can see my order in my School email showing the detailed Summary of my orders that i placed with my toppings and quantity with the total price.
+
+![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp9/Documentation/Mobile%206%20Screenshot.PNG?raw=true)
+
+
+
+
+
+
+
 
 
 

@@ -14,3 +14,13 @@
 ### So when you click on the summary button, you can see the summary detail of your order with the quantity
 
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp9/Documentation/Mobile%202%20screenshot.PNG?raw=true)
+
+
+### Clicking on the Order button will open up my order in my gmail showing the the order i placed with the quanlity and the price.  
+
+![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp9/Documentation/Mobile%205%20Screenshot.PNG?raw=true)
+
+
+
+
+

@@ -1,4 +1,9 @@
+### This is Mobile_Lesson 5,Which we created both the Employer activities and Employee activities.  where for my Employee activities, i created a delete function and update. We are able to delete any information of an Employee and also able to update any the information.
+
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp11/Documentation/Snapshot%20mobile_5%201.PNG?raw=true)
+
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp11/Documentation/Snapshot%20mobile_5%202.PNG?raw=true)
+
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp11/Documentation/Snapshot%20mobile_5%204.PNG?raw=true)
+
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp11/Documentation/Snapshot%20mobile_5%2012.PNG?raw=true)

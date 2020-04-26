@@ -9,8 +9,12 @@
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp11/Documentation/Snapshot%20mobile_5%2012.PNG?raw=true)
 
 
+### This is where we use the firebase database, I was able to create an account, Sign in into my account. I save both my name and phone number in the Realtime database. You can update your information and also able to sign out of your account. 
 
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp11/Documentation/Snapshot%20mobile_5%208.PNG?raw=true)
+
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp11/Documentation/Snapshot%20mobile_5%209.PNG?raw=true)
+
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp11/Documentation/Snapshot%20mobile_5%2013.PNG?raw=true)
+
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp11/Documentation/Snapshot%20mobile_5%2014.PNG?raw=true)

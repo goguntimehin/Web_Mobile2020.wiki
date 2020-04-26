@@ -1,4 +1,4 @@
-### This is Mobile_Lesson 5,Which we created both the Employer activities and Employee activities. We are able to save all information of Employer and Employee into database called Sqlite.  where for my Employee activities, i created a delete function and update. We are able to delete any information of an Employee and also able to update any information.
+### This is Mobile_Lesson 5,Which we created both the Employer activities and Employee activities. We are able to save all information of Employer and Employee into database called Sqlite. We can click search to see all the save information for our Employer and Employee,  where for my Employee activities, i created a delete function and update. We are able to delete any information of an Employee and also able to update any information.
 
 ![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp11/Documentation/Snapshot%20mobile_5%201.PNG?raw=true)
 

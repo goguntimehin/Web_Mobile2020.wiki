@@ -1,0 +1,1 @@
+![](https://github.com/goguntimehin/Web_Mobile2020/blob/master/icp12/Documentation/snapshot%20mobile_6%201.PNG?raw=true)
